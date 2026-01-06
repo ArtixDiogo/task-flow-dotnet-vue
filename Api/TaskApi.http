@@ -1,0 +1,6 @@
+@SiegApi_HostAddress = http://localhost:5245
+
+GET {{SiegApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
